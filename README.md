@@ -1,6 +1,6 @@
 # Hi 👋, I'm Thanh Cong Chien
 
-### 🎮 Game Developer · Unity & C# · AI-Assisted Development
+### 🤖 Software Engineer · AI Agents & Game Development
 
 📄 **[Download my CV (PDF)](./ThanhCongChien-CV.pdf)** &nbsp;|&nbsp; 📍 Da Nang, Vietnam &nbsp;|&nbsp; ✉️ thnhcngchin@gmail.com
 
@@ -8,18 +8,18 @@
 
 ## 👨‍💻 About Me
 
-An accomplished software engineer specialising in Object-Oriented Programming and analysis, with
-experience across the full software design life cycle — design, interface implementation, testing
-and delivery. I build games and real-time 3D simulations with Unity/C#, and I apply modern
-AI-assisted engineering workflows (Anthropic Claude) to ship faster and more reliably.
+Software engineer experienced in Object-Oriented Programming and the full software design life cycle, from
+design and implementation to testing and delivery. Currently building AI agent applications at FPT Software
+Da Nang, combining LLM integration and agentic workflows with hands-on Unity/C# experience in games and
+real-time 3D simulation.
 
 ---
 
 ## 🛠️ Skills
 
 **AI / LLM Engineering (Anthropic Claude)**
+- AI agent development: tool calling, task decomposition, context management and evaluation loops
 - Claude Code configuration & workflow design (`CLAUDE.md`, project/user rules, custom slash commands, Skills, hooks, settings & permissions)
-- Agentic loop design: task decomposition, session resumption, structured hand-offs and human-in-the-loop escalation
 - Model Context Protocol (MCP) servers — scoping, authentication and tool integration
 - Structured output & tool use: JSON schemas, `tool_choice`, extraction schemas, hallucination reduction
 - Claude API: Messages API and Message Batches API, stateless conversation handling
@@ -49,17 +49,38 @@ AI-assisted engineering workflows (Anthropic Claude) to ship faster and more rel
 
 ## 💼 Experience
 
-### Unity Developer — IMWI · `Jul 2022 – Oct 2022`
-3D virtual factory simulation software for Oculus VR:
-- Designed a system to simulate a virtual factory and build Delta-X robot movement
-- Controlled robot motion and connected the web server via Socket.IO
-- Opened a virtual web browser inside Unity (VirXF)
-- Broadcast Unity-rendered video to the web server over the network
+### AI Agent Developer — FPT Software Da Nang · `Feb 2026 – Now`
+- Develop AI agent applications using LLMs and tool calling
+- Build agentic workflows for enterprise projects
+- Integrate MCP servers, APIs and structured outputs
+- Design prompts, context management and evaluation loops
 
-### Game Developer — PAPA Group · `Mar 2021 – Sep 2021`
-- Worked with Unity for 7+ months across several game projects
-- Built systems to triage naming requests and manage the creative workflow
-- **MitMight** — a 2D casual shooter; client-side developer from UI to core systems (item trading, rankings, post-match rewards) → [Google Play](https://play.google.com/store/apps/details?id=com.CTMTcoltd.MitMight)
+### Game Developer — Personal Project · `Feb 2024 – Feb 2026`
+- Worked on personal projects outside company projects
+
+### Unity Developer — FPT Software Da Nang · `Aug 2023 – Feb 2024`
+- Developed game features for the corporation's app
+- Contributed to the 7-Eleven supermarket sales application and other projects
+
+### Unity Developer — STI Solutions · `Feb 2023 – Jul 2023`
+- Built **Kingdom Raids** features: Friend, Letter, Heroes...
+- 🔗 [Kingdom Raids](https://mainnet.kingdomraids.io/)
+
+### Unity Developer — IMWI · `Jul 2022 – Oct 2022`
+- 3D virtual factory simulation software for Oculus VR
+- Built Delta-X robot movement and motion control
+- Connected the web server via Socket.IO
+- Opened a virtual web browser inside Unity (VirXF)
+- Streamed Unity renders to the web server
+- 🔗 [Virtual Factory](https://github.com/thanhcongchien/Vitural-Factory)
+
+### Game Developer — Papa Group · `Mar 2021 – Sep 2021`
+- Joined the full project development life cycle
+- Worked 7+ months on several Unity game projects
+- Built naming-request and creative-workflow systems
+- Built **MitMight**, a 2D casual shooter, as client-side developer
+- Implemented item trading, rankings and post-match rewards
+- 🎮 [MitMight on Google Play](https://play.google.com/store/apps/details?id=com.CTMTcoltd.MitMight&hl=en_US&gl=US)
 
 ---
 
@@ -91,8 +112,10 @@ AI-assisted engineering workflows (Anthropic Claude) to ship faster and more rel
 <details>
 <summary>References</summary>
 
-- VNUK Institute for Search & Executive Educative — contact@vnuk.edu.vn
-- PAPA Group — CEO Mai Thanh Xuan
-- IMWI — CEO Doan Hong Trung
+- **FPT Software Da Nang** — GST.DN · PO: linhdl@fpt.com
+- **STI Solutions** — CEO: Thuy Viet Quoc · quoctv@stisolutions.net
+- **Papa Group** — CEO: Mai Thanh Xuan · xuan.maithanh@papagroup.net
+- **IMWI** — CEO: Doan Hong Trung · trungdoanhong@gmail.com
+- **VNUK Institute for Search & Executive Educative** — contact@vnuk.edu.vn
 
 </details>

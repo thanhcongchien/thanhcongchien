@@ -108,6 +108,7 @@ real-time 3D simulation.
 - ✉️ [thnhcngchin@gmail.com](mailto:thnhcngchin@gmail.com)
 - ☎️ (+84) 779 439 284
 - 🐙 [github.com/thanhcongchien](https://github.com/thanhcongchien)
+- 💼 [linkedin.com/in/chien-thanh-457956174](https://www.linkedin.com/in/chien-thanh-457956174)
 
 <details>
 <summary>References</summary>
